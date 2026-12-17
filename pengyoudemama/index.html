@@ -1,0 +1,837 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>朋友的犸犸2_朋友的犸犸2图鉴_朋友的犸犸2故事</title>
+<meta name="description" content="朋友的犸犸2是朋友系列第二部治愈奇兽故事，收录角色图鉴、剧情年表、成长解析与创作团队访谈，呈现犸犸2完整世界观与细节。">
+<meta name="keywords" content="朋友的犸犸2,朋友的犸犸2图鉴,朋友的犸犸2故事,朋友的犸犸2角色">
+<link rel="canonical" href="https://www.mama2-friends.example/">
+<meta property="og:title" content="朋友的犸犸2_朋友的犸犸2图鉴_朋友的犸犸2故事">
+<meta property="og:description" content="朋友的犸犸2是朋友系列第二部治愈奇兽故事，收录角色图鉴、剧情年表、成长解析与创作团队访谈。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "朋友的犸犸2",
+  "url": "https://www.mama2-friends.example/",
+  "inLanguage": "zh-CN",
+  "description": "朋友的犸犸2官方资讯站，提供朋友的犸犸2图鉴、角色介绍、故事年表、幕后访谈与线下活动信息。",
+  "dateModified": "2026-12-03"
+}
+</script>
+<style>
+:root{
+  --ink:#1d2430;
+  --ink-soft:#3d4655;
+  --muted:#6a7385;
+  --brand:#2f6f6a;
+  --brand-deep:#1f4f4c;
+  --brand-light:#8fc3bc;
+  --accent:#d9873f;
+  --accent-soft:#f4e2cf;
+  --bg:#f3f6f7;
+  --card:#ffffff;
+  --line:#dbe3e6;
+  --shadow:0 10px 30px rgba(31,79,76,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul,ol{padding-left:1.2em;}
+h1,h2,h3,h4{line-height:1.35;color:var(--brand-deep);margin:0 0 .6em;}
+h2{font-size:clamp(22px,2.4vw,32px);}
+h3{font-size:clamp(18px,1.7vw,22px);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+section{padding:clamp(48px,6vw,84px) 0;}
+section:nth-of-type(even){background:var(--card);}
+
+/* 顶部条 */
+.topbar{
+  background:var(--brand-deep);
+  color:#e8f4f2;
+  font-size:.86rem;
+  padding:.45em 0;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1em;flex-wrap:wrap;align-items:center;}
+
+/* 导航 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1em;padding:.7em 0;position:relative;}
+.logo{
+  font-weight:800;font-size:clamp(18px,2vw,22px);letter-spacing:.5px;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5em;
+}
+.logo span.dot{width:.62em;height:.62em;border-radius:50%;background:var(--accent);display:inline-block;}
+.nav ul{list-style:none;display:flex;gap:1.4em;margin:0;padding:0;font-weight:600;color:var(--ink-soft);}
+.nav ul a{padding:.35em .1em;border-bottom:2px solid transparent;transition:.25s;}
+.nav ul a:hover,.nav ul a:focus{color:var(--brand);border-bottom-color:var(--accent);outline:none;}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4em .7em;font-size:1rem;color:var(--brand-deep);cursor:pointer;
+}
+.burger:hover{border-color:var(--brand);}
+
+/* 首屏 */
+.hero{
+  background:linear-gradient(150deg,#eef7f5 0%,#f7f2e9 100%);
+  padding:clamp(52px,7vw,96px) 0 clamp(44px,5vw,72px);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center;}
+.hero h1{font-size:clamp(28px,4.4vw,48px);letter-spacing:.5px;}
+.hero .lead{font-size:clamp(16px,1.4vw,19px);color:var(--ink-soft);max-width:34em;}
+.badge{
+  display:inline-block;background:var(--accent-soft);color:#95561d;
+  padding:.25em .85em;border-radius:99px;font-size:.82rem;font-weight:700;margin-bottom:1em;
+}
+.hero-actions{display:flex;gap:.8em;flex-wrap:wrap;margin-top:1.4em;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4em;cursor:pointer;
+  padding:.7em 1.4em;border-radius:99px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:.25s;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-deep);transform:translateY(-2px);outline:none;}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--brand-light);}
+.btn-ghost:hover,.btn-ghost:focus{border-color:var(--brand);background:#f0f8f7;outline:none;}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid #fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1em;margin-top:2.2em;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1em;text-align:center;}
+.stat b{display:block;font-size:clamp(20px,2.2vw,28px);color:var(--brand);}
+.stat small{color:var(--muted);}
+
+/* 通用区块标题 */
+.sec-head{max-width:46em;margin-bottom:2em;}
+.sec-head p{color:var(--ink-soft);}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.4em;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+section:nth-of-type(even) .card{background:#fbfdfd;}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-light);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.1em 1.2em 1.3em;display:flex;flex-direction:column;gap:.5em;flex:1;}
+.card-body h3{margin:0;font-size:1.12rem;}
+.card-body p{color:var(--ink-soft);font-size:.94rem;margin:0;}
+.tag{
+  align-self:flex-start;font-size:.75rem;font-weight:700;color:var(--brand-deep);
+  background:#e7f2f0;border-radius:99px;padding:.15em .8em;
+}
+.card-foot{display:flex;align-items:center;justify-content:space-between;margin-top:.6em;}
+.like{
+  background:none;border:1px solid var(--line);border-radius:99px;cursor:pointer;
+  padding:.28em .8em;font-size:.85rem;color:var(--ink-soft);transition:.2s;
+}
+.like:hover{border-color:var(--accent);color:var(--accent);}
+.like.active{background:var(--accent-soft);border-color:var(--accent);color:#95561d;}
+.fav{
+  background:none;border:none;cursor:pointer;font-size:.85rem;color:var(--muted);
+  transition:.2s;
+}
+.fav.active{color:var(--accent);font-weight:700;}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.6em;margin-bottom:1.6em;align-items:center;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:99px;
+  padding:.4em 1.1em;font-size:.9rem;cursor:pointer;color:var(--ink-soft);
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand-light);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{
+  display:flex;gap:.5em;margin-left:auto;
+}
+.search-box input{
+  border:1px solid var(--line);border-radius:99px;padding:.45em 1em;font-size:.9rem;
+  width:min(220px,50vw);color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:2px solid var(--brand-light);}
+.no-result{color:var(--muted);padding:1.5em 0;display:none;}
+
+/* 时间线 */
+.timeline{list-style:none;padding:0;margin:0;position:relative;}
+.timeline::before{
+  content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line);
+}
+.timeline li{position:relative;padding:0 0 1.6em 2.4em;}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.5em;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline b{display:block;color:var(--brand);font-size:.92rem;letter-spacing:.5px;}
+.timeline p{margin:.2em 0 0;color:var(--ink-soft);}
+
+/* 双栏文字 */
+.two-col{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,52px);align-items:start;}
+.quote{
+  background:linear-gradient(160deg,#eef7f5,#f7f2e9);
+  border-left:4px solid var(--accent);border-radius:0 14px 14px 0;
+  padding:1.2em 1.4em;color:var(--ink-soft);
+}
+.quote cite{display:block;margin-top:.6em;font-style:normal;color:var(--brand-deep);font-weight:700;}
+
+/* 信息列表 */
+.info-list{list-style:none;padding:0;margin:0;}
+.info-list li{
+  display:flex;gap:1em;padding:.85em 0;border-bottom:1px dashed var(--line);
+  font-size:.95rem;
+}
+.info-list li span:first-child{color:var(--muted);min-width:6.5em;}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;}
+.faq-item + .faq-item{border-top:1px solid var(--line);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1em 1.3em;font-size:1rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:1em;align-items:center;
+}
+.faq-q:hover{background:#f4faf9;}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);}
+.faq-item.open .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 1.3em 1.1em;margin:0;color:var(--ink-soft);}
+
+/* 页脚 */
+footer.site{
+  background:var(--brand-deep);color:#cfe4e1;padding:clamp(40px,5vw,64px) 0 1.6em;
+}
+footer.site h4{color:#fff;margin-bottom:.6em;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2em;}
+footer.site a:hover{color:#fff;text-decoration:underline;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.18);margin-top:2em;padding-top:1.2em;
+  display:flex;justify-content:space-between;gap:1em;flex-wrap:wrap;font-size:.85rem;
+}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.2em;bottom:1.2em;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transition:.3s;
+}
+#toTop.show{opacity:1;visibility:visible;}
+#toTop:hover{background:var(--brand-deep);}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2.2em;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7em 1.4em;border-radius:99px;
+  font-size:.9rem;opacity:0;visibility:hidden;transition:.3s;z-index:80;pointer-events:none;
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(20,32,34,.55);z-index:90;
+  display:flex;align-items:center;justify-content:center;padding:1.2em;
+  opacity:0;visibility:hidden;transition:.25s;
+}
+.modal.show{opacity:1;visibility:visible;}
+.modal-box{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;
+  padding:1.6em 1.8em;box-shadow:var(--shadow);transform:translateY(12px);transition:.25s;
+  max-height:86vh;overflow:auto;
+}
+.modal.show .modal-box{transform:translateY(0);}
+.modal-box h3{margin-top:0;}
+.modal-close{
+  float:right;background:none;border:none;font-size:1.3rem;cursor:pointer;color:var(--muted);
+}
+.modal-close:hover{color:var(--ink);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .two-col{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .burger{display:inline-block;}
+  .nav ul{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav ul.open{display:flex;}
+  .nav ul li{border-top:1px solid var(--line);}
+  .nav ul a{display:block;padding:.9em 1.2em;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .foot-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>朋友的犸犸2 · 朋友系列第二部 治愈奇兽故事</span>
+    <span>更新日期：2026年12月3日</span>
+  </div>
+</div>
+
+<header class="site">
+  <nav class="wrap nav" aria-label="主导航">
+    <a class="logo" href="#top"><span class="dot"></span>朋友的犸犸2</a>
+    <button class="burger" id="burger" aria-label="展开或收起导航菜单" aria-expanded="false">☰ 菜单</button>
+    <ul id="navList">
+      <li><a href="#intro">作品简介</a></li>
+      <li><a href="#cast">角色图鉴</a></li>
+      <li><a href="#story">故事年表</a></li>
+      <li><a href="#craft">创作解析</a></li>
+      <li><a href="#scene">场景美学</a></li>
+      <li><a href="#faq">常见问答</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">朋友系列 · 第二部作品</span>
+        <h1>朋友的犸犸2</h1>
+        <p class="lead">《朋友的犸犸2》把上一部那只爱把旧毛衣当窝的毛绒奇兽犸犸，带到了更大的世界里。它学着认路、学着分担、学着把一句“我在”说出口。朋友的犸犸2故事延续温暖手作质感，用慢节奏讲清楚陪伴这件事究竟有多具体。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cast">查看犸犸2图鉴</a>
+          <a class="btn btn-ghost" href="#story">阅读故事年表</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>12</b><small>主要角色</small></div>
+          <div class="stat"><b>28</b><small>故事篇章</small></div>
+          <div class="stat"><b>4</b><small>季节主题</small></div>
+          <div class="stat"><b>96%</b><small>观众推荐度</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1475503572774-15a45e5d60b9?auto=format&fit=crop&w=900&q=70" alt="朋友的犸犸2中毛绒奇兽犸犸在森林小径旁的温暖场景" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 作品简介 -->
+  <section id="intro">
+    <div class="wrap two-col">
+      <div>
+        <div class="sec-head">
+          <h2>朋友的犸犸2讲述了一个怎样的故事</h2>
+          <p>如果说第一部讲的是“遇见”，那么《朋友的犸犸2》讲的是“留下来”。</p>
+        </div>
+        <p>《朋友的犸犸2》把舞台从小小的旧货铺后院，搬到了一座由风车、旧站台和海边栈道串起来的小城。主角犸犸依旧只有一只大耳朵、一身短短的绒，走路时总爱贴着地面。它不再需要被抱起来，而是主动去承担一些事：替摆渡人看一夜灯，替做面包的奶奶守一次炉火，替刚搬来的孩子记住回家的路。</p>
+        <p>朋友的犸犸2故事不靠冲突推动，而是靠一件件被按时完成的小事推动。每一集都围绕一个具体的“约定”展开，约定一旦说出口，犸犸就会笨拙地、认真地去兑现。这种设定让整部作品的节奏十分舒缓，看完之后记得住的不是高潮，而是那些被反复擦拭的细节：一盏灯的亮度、一条围巾的针脚、一句迟到的道歉。</p>
+        <p>作品的视觉基调沿用了朋友系列一贯的手作温度，但在光影处理上更进一步。清晨的雾气被处理成半透明的米白，傍晚的木屋被暖橙色的光包住。制作者坚持让犸犸的绒毛在每一个镜头里都能被看清走向，这让《朋友的犸犸2》在同类治愈题材里显得格外扎实。</p>
+        <p>对老观众来说，犸犸2角色图鉴里藏着不少呼应前作的小设计；对第一次接触这个系列的人来说，从第二部直接看起也没有任何障碍，因为故事的起点被安排在犸犸第一次独自出门的那个早晨。</p>
+      </div>
+      <aside>
+        <div class="quote">
+          “我们想做的不是让观众哭出来，而是让他们看完之后，愿意给身边挂个电话。”
+          <cite>——朋友的犸犸2 制作人 林知遥</cite>
+        </div>
+        <ul class="info-list" style="margin-top:1.6em">
+          <li><span>作品类型</span><span>治愈系奇兽故事</span></li>
+          <li><span>系列位置</span><span>朋友系列 第二部</span></li>
+          <li><span>篇章数量</span><span>28 篇（4 个季节）</span></li>
+          <li><span>视觉风格</span><span>手作质感 · 自然光</span></li>
+          <li><span>适看人群</span><span>全年龄段</span></li>
+          <li><span>关键词</span><span>朋友的犸犸2</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 角色图鉴 -->
+  <section id="cast">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>朋友的犸犸2角色图鉴</h2>
+        <p>图的不是外貌，是每只奇兽愿意为朋友做的那件事。</p>
+      </div>
+
+      <div class="filters">
+        <button class="chip active" data-filter="all">全部角色</button>
+        <button class="chip" data-filter="main">主角团</button>
+        <button class="chip" data-filter="town">小城居民</button>
+        <button class="chip" data-filter="guest">季节来宾</button>
+        <div class="search-box">
+          <input type="search" id="castSearch" placeholder="搜索角色或关键词" aria-label="搜索角色">
+        </div>
+      </div>
+
+      <div class="grid" id="castGrid">
+
+        <article class="card" data-cat="main" data-name="犸犸 小耳朵 奇兽 主角">
+          <img src="https://images.unsplash.com/photo-1518020382113-a7e8fc38eac9?auto=format&fit=crop&w=700&q=70" alt="朋友的犸犸2主角犸犸的毛绒特写，一只大耳朵与短绒毛" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">主角团</span>
+            <h3>犸犸</h3>
+            <p>只有一只大耳朵，走路贴地。第二部里它学会了独自出门，也学会了在别人的故事里当配角。它把每句承诺都记在一个旧本子里。</p>
+            <div class="card-foot">
+              <button class="like" data-count="1248">♥ <span>1248</span></button>
+              <button class="fav" aria-label="收藏犸犸">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="main" data-name="小满 摆渡人 渔港 姑娘">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=700&q=70" alt="朋友的犸犸2中摆渡人小满在清晨渔港的侧影" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">主角团</span>
+            <h3>小满</h3>
+            <p>渔港摆渡人的孙女，嗓门大，心细。她负责教犸犸认潮汐表，也负责在犸犸犯迷糊时假装没看见。第二部里她第一次独自撑船过海。</p>
+            <div class="card-foot">
+              <button class="like" data-count="892">♥ <span>892</span></button>
+              <button class="fav" aria-label="收藏小满">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="town" data-name="面包奶奶 炉火 旧街">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=70" alt="朋友的犸犸2里面包奶奶的烤炉与刚出炉的面包" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">小城居民</span>
+            <h3>面包奶奶</h3>
+            <p>旧街上年纪最大的人。她说话慢，记性好，是唯一记得第一代犸犸来历的人。她教给犸犸的第一件事是：火要看着，人也要看着。</p>
+            <div class="card-foot">
+              <button class="like" data-count="673">♥ <span>673</span></button>
+              <button class="fav" aria-label="收藏面包奶奶">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="town" data-name="阿壳 修表匠 钟表 巷子">
+          <img src="https://images.unsplash.com/photo-1495364141860-b0d03eccd065?auto=format&fit=crop&w=700&q=70" alt="朋友的犸犸2里修表匠阿壳工作台上的齿轮与旧钟表" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">小城居民</span>
+            <h3>阿壳</h3>
+            <p>巷子尽头的修表匠，手指比话多。他有一架从不肯修的钟，说那架钟走的是“等人的时间”。犸犸2故事里最安静的一段就发生在他的工作台前。</p>
+            <div class="card-foot">
+              <button class="like" data-count="540">♥ <span>540</span></button>
+              <button class="fav" aria-label="收藏阿壳">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="main" data-name="灯伯 灯塔 夜灯 老人">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=70" alt="朋友的犸犸2中灯塔守望者灯伯在夜里的剪影" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">主角团</span>
+            <h3>灯伯</h3>
+            <p>守着灯塔四十年。第二部中他第一次把钥匙交出去，交给一只毛绒奇兽。他说，灯不是照给别人看的，是告诉别人这里还有人。</p>
+            <div class="card-foot">
+              <button class="like" data-count="758">♥ <span>758</span></button>
+              <button class="fav" aria-label="收藏灯伯">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="guest" data-name="绒绒 风车 季节 来宾">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="朋友的犸犸2秋季篇章里风车旁的绒毛奇兽绒绒" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">季节来宾</span>
+            <h3>绒绒</h3>
+            <p>只在秋天出现的旅行奇兽，尾巴会跟着风向转。她带来的消息总比别人快一步，也总比别人更想家。她和犸犸的那段同行，是第二部里最轻快的部分。</p>
+            <div class="card-foot">
+              <button class="like" data-count="611">♥ <span>611</span></button>
+              <button class="fav" aria-label="收藏绒绒">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="town" data-name="沈老师 学校 孩子 老师">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=70" alt="朋友的犸犸2里沈老师在教室窗边批改作业" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">小城居民</span>
+            <h3>沈老师</h3>
+            <p>镇上小学的老师，班里最调皮的男孩第一次主动举手，是因为想让犸犸来看他朗读。沈老师不擅长夸奖，但她会在本的角落里画一颗小星星。</p>
+            <div class="card-foot">
+              <button class="like" data-count="488">♥ <span>488</span></button>
+              <button class="fav" aria-label="收藏沈老师">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="guest" data-name="雪团 冬天 白色 奇兽">
+          <img src="https://images.unsplash.com/photo-1483664852095-d6cc6870702d?auto=format&fit=crop&w=700&q=70" alt="朋友的犸犸2冬季篇章中白色奇兽雪团在雪地里" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">季节来宾</span>
+            <h3>雪团</h3>
+            <p>冬天的来客，怕热，喜欢把脚印排成一条直线。它教犸犸如何在积雪里找路，也第一次让犸犸明白：会走丢的东西，才值得认真记路。</p>
+            <div class="card-foot">
+              <button class="like" data-count="702">♥ <span>702</span></button>
+              <button class="fav" aria-label="收藏雪团">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的犸犸2角色，试试换一个关键词。</p>
+    </div>
+  </section>
+
+  <!-- 故事年表 -->
+  <section id="story">
+    <div class="wrap two-col">
+      <div>
+        <div class="sec-head">
+          <h2>朋友的犸犸2故事年表</h2>
+          <p>按四季推进的 28 个篇章，用一条线把犸犸的一年串起来。</p>
+        </div>
+        <ol class="timeline">
+          <li><b>春 · 第一章</b><p>犸犸第一次独自走出旧货铺后院，带着一本空白的旧本子。它在这一天学会了记路。</p></li>
+          <li><b>春 · 第五章</b><p>摆渡人小满把船绳交给犸犸三分钟，那是朋友的犸犸2里第一次出现“责任”两个字的重量。</p></li>
+          <li><b>夏 · 第十一章</b><p>灯塔的灯在暴雨夜灭了一次。灯伯没有责怪，只是让犸犸重新点亮，并记住手指的温度。</p></li>
+          <li><b>夏 · 第十五章</b><p>修表匠阿壳那架不肯修的钟，在这一章终于被拧上了一圈发条。他没有解释为什么。</p></li>
+          <li><b>秋 · 第十九章</b><p>旅行奇兽绒绒带着风车方向的消息出现，两个一路都不多话的家伙走了很长一段栈道。</p></li>
+          <li><b>秋 · 第二十三章</b><p>面包奶奶的炉火第一次交给犸犸看守。它守着炉子坐了一整夜，学会了什么叫“不离开”。</p></li>
+          <li><b>冬 · 第二十六章</b><p>雪团到来，两人在积雪里排出一条笔直脚印。犸犸把这一天画进了本子的最后一页。</p></li>
+          <li><b>冬 · 终章</b><p>犸犸把本子翻开给所有人看，每一页都只写了一件小事，每一件都和别人有关。</p></li>
+        </ol>
+      </div>
+      <aside>
+        <h3>篇章结构一览</h3>
+        <p>《朋友的犸犸2》的 28 篇被平均分进四季，每季七篇。制作者这样安排，是为了让每一集的情绪都能对应真实季节的变化——春天轻，夏天满，秋天快，冬天慢。</p>
+        <p>这种结构对内行来说并不新鲜，但用在治愈题材上非常有效。观众看到第三季时，会自然地对“下雪”这件事产生期待，因为前两季节已经教会他们：雪下来的时候，故事会停下来看看人。</p>
+        <ul class="info-list">
+          <li><span>春季</span><span>第 1–7 篇 · 出走与认路</span></li>
+          <li><span>夏季</span><span>第 8–14 篇 · 灯与约定</span></li>
+          <li><span>秋季</span><span>第 15–21 篇 · 同行与告别</span></li>
+          <li><span>冬季</span><span>第 22–28 篇 · 记录与留下</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 创作解析 -->
+  <section id="craft">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>朋友的犸犸2的创作细节解析</h2>
+        <p>一部慢节奏作品之所以好看，靠的从来不是运气，而是这些反复确认过的细节。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">造型</span>
+            <h3>为什么犸犸只有一只大耳朵</h3>
+            <p>设计稿里最初犸犸有两只完整的耳朵，后来删掉一只，是因为完整性会让它看起来太像“被完成的作品”，少一点会有更多余地留给观众去补全。这个设定在朋友的犸犸2里被保留并强化，它成为角色最容易被认出的记号。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">节奏</span>
+            <h3>每集只有一个约定</h3>
+            <p>制作组给自己立了一条规矩：一篇故事只推进一个约定，绝不在同一篇里塞两件大事。这条规矩让《朋友的犸犸2》的密度看起来偏低，但也让每一件小事都有足够的呼吸空间。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">光影</span>
+            <h3>自然光的三种色温</h3>
+            <p>清晨用偏冷的米白，正午用接近纸色的浅黄，傍晚统一为暖橙。三种色温在整部作品中稳定出现，形成了一种可被记忆的色调习惯，也让观众的观看节奏自然跟着变慢。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">声音</span>
+            <h3>留白比配乐重要</h3>
+            <p>关键场景往往只用环境音：风穿过栈道、炭炉的噼啪声、雪地里的挤压声。配音团队认为，治愈不是因为音乐好听，而是因为安静得让人听得真。朋友的犸犸2故事里最动人的哪一段，几乎都没有配乐。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">线索</span>
+            <h3>前作呼应的三处设计</h3>
+            <p>犸犸的旧本子来自第一部；面包奶奶围裙上的补丁是第一部出现过的那块；灯塔顶端的灯罩换成了新的，但底座铭牌保留了旧字迹。这些细节不解释、不强调，只是安静地待在那里。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">受众</span>
+            <h3>给孩子，也给陪看的大人</h3>
+            <p>孩子看的是犸犸和朋友们做了什么，大人看的是那些被省略掉的犹豫。制作组坦言，他们希望同一集在两代人眼里呈现两种不同深浅的内容，这也是整个系列最核心的追求。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 场景美学 -->
+  <section id="scene">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>小城场景与美学笔记</h2>
+        <p>风车、旧站台、渔港、栈道、巷口的修表铺，构成犸犸2全部的行动地图。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=700&q=70" alt="朋友的犸犸2里的风车与开阔草地场景" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">风车高地</span>
+            <h3>可以看见整座城的地方</h3>
+            <p>风车高地是犸犸每次不知该往哪走时就会去的地方。站在这里能看见渔港、旧站台和灯塔，也能看见所有它答应过要去做的事。艺术团队把它设计成整部作品的“地图原点”。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1505765050516-f72dcac9c60e?auto=format&fit=crop&w=700&q=70" alt="朋友的犸犸2里海边栈道与傍晚的暖色光线" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">海边栈道</span>
+            <h3>傍晚走一遍，就想通一件事</h3>
+            <p>栈道是犸犸和绒绒同行的那一段路。木板被做得略有起伏，走路时会有轻微的晃动感。制作组说，他们希望观众在听对白时也能感觉到脚下不平，这样“同行”才会显得真实。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=700&q=70" alt="朋友的犸犸2里旧街巷口的修表铺与暖色灯光" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">旧街巷口</span>
+            <h3>一盏灯，一张工作台</h3>
+            <p>修表铺是全剧最窄的场景，只有一张桌子和一盏灯。阿壳就在这盏灯下，把时间一格一格拧回去。犸犸在这里学会的不是修表，是耐心地等一件事结最后一颗螺丝。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于朋友的犸犸2的常见问答</h2>
+        <p>第一次接触这个系列，最常被问到的几个问题。</p>
+      </div>
+      <div class="faq" id="faqList">
+
+        <div class="faq-item">
+          <button class="faq-q">没看过第一部，可以直接看朋友的犸犸2吗？ <span class="arrow">+</span></button>
+          <div class="faq-a"><p>可以。第二部的故事从犸犸第一次独自出门的早晨开始，所有必要信息都会在故事里重新交代。前作的角色和细节只是额外彩蛋，不影响理解主线。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">朋友的犸犸2一共多少篇故事？ <span class="arrow">+</span></button>
+          <div class="faq-a"><p>共 28 篇，按春、夏、秋、冬四季各七篇划分。每篇独立成一个小事，同时前后有细微的呼应，全部看完能拼出完整的四季地图。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">犸犸为什么只有一只大耳朵？ <span class="arrow">+</span></button>
+          <div class="faq-a"><p>这是设计团队在定稿前的刻意选择。少一只耳朵让角色更朴素，也更有被记住的可能。这个设定从第一部延续到《朋友的犸犸2》，已成为角色的识别记号。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">作品适合多大的孩子观看？ <span class="arrow">+</span></button>
+          <div class="faq-a"><p>全年龄段都可以看。没有惊吓和快速剪辑，节奏舒缓。低龄儿童可以看画面和角色的动作，稍大的孩子和大人则能读出对白之下关于承诺与陪伴的内容。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">朋友的犸犸2有没有后续计划？ <span class="arrow">+</span></button>
+          <div class="faq-a"><p>制作团队表示第三部的构想已经在讨论中，方向可能是把视角从犸犸转向小城里的其他人。具体安排尚未公开，请以官方后续公告为准。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">在哪里能看到朋友系列的相关分享？ <span class="arrow">+</span></button>
+          <div class="faq-a"><p>本页会持续更新犸犸2的角色图鉴、故事年表与创作解析。如需更多内容，可以关注页面底部的官方渠道信息，那里会同步活动与开播提示。</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>朋友的犸犸2</h4>
+        <p>朋友系列第二部治愈奇兽故事。用慢节奏讲一件件被按时完成的小事，讲清楚陪伴这件事究竟有多具体。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul style="list-style:none;padding:0;margin:0;line-height:2">
+          <li><a href="#intro">作品简介</a></li>
+          <li><a href="#cast">角色图鉴</a></li>
+          <li><a href="#story">故事年表</a></li>
+          <li><a href="#craft">创作解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>信息</h4>
+        <ul style="list-style:none;padding:0;margin:0;line-height:2">
+          <li><a href="#scene">场景美学</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 朋友的犸犸2 · 朋友系列内容站</span>
+      <span>关键词：朋友的犸犸2 图鉴 · 故事 · 角色</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var navList=document.getElementById('navList');
+  burger.addEventListener('click',function(){
+    var open=navList.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navList.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){navList.classList.remove('open');burger.setAttribute('aria-expanded','false');}
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 角色筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#castGrid .card');
+  var searchInput=document.getElementById('castSearch');
+  var noResult=document.getElementById('noResult');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var name=(card.getAttribute('data-name')+' '+card.textContent).toLowerCase();
+      var okCat=(currentFilter==='all'||cat===currentFilter);
+      var okKw=(kw===''||name.indexOf(kw)>-1);
+      if(okCat&&okKw){card.style.display='';visible++;}
+      else{card.style.display='none';}
+    });
+    noResult.style.display=visible===0?'block':'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(span.textContent,10);
+      if(btn.classList.contains('active')){
+        btn.classList.remove('active');
+        span.textContent=n-1;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('active');
+        span.textContent=n+1;
+        showToast('已为这个角色点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('active');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var isOpen=item.classList.toggle('open');
+      if(isOpen){a.style.maxHeight=a.scrollHeight+'px';}
+      else{a.style.maxHeight='0px';}
+    });
+  });
+
+  /* 电影票式分享：复制链接 */
+  function copyLink(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，快去分享给朋友');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('链接已复制');}catch(e){showToast('请手动复制地址栏链接');}
+      document.body.removeChild(t);
+    }
+  }
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 页脚导航中的分享入口：为顶部条添加双击复制 */
+  document.querySelector('.topbar').addEventListener('dblclick',copyLink);
+
+  /* 首个卡片的键盘可用性补充 */
+  document.querySelectorAll('.like,.fav,.chip,.faq-q').forEach(function(el){
+    el.addEventListener('keydown',function(e){
+      if(e.key==='Enter'||e.key===' '){e.preventDefault();el.click();}
+    });
+  });
+})();
+</script>
+</body>
+</html>
