@@ -1,0 +1,801 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9传媒剧在线mv在线看免费版_高清剧集在线观看_9传媒免费资源站</title>
+<meta name="description" content="9传媒剧在线mv在线看免费版是面向剧迷与MV爱好者的在线观影站，提供9传媒剧在线MV高清免费观看、剧集片单、主题歌单与追剧指南。">
+<meta name="keywords" content="9传媒剧在线mv在线看免费版,9传媒剧在线MV,9传媒MV在线看,免费剧集在线观看">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2b3a8f;
+  --brand-2:#4f6bff;
+  --accent:#ff6b3d;
+  --ink:#141a2e;
+  --ink-2:#3a4361;
+  --muted:#6b7391;
+  --line:#e3e7f5;
+  --bg:#f6f7fd;
+  --card:#ffffff;
+  --ok:#17a673;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,32,80,.08);
+  --shadow-hover:0 18px 44px rgba(22,32,80,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:14px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:clamp(15px,1.5vw,18px);letter-spacing:.5px;color:var(--brand)}
+.logo-mark{
+  width:34px;height:34px;flex:none;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));
+  color:#fff;display:grid;place-items:center;font-size:14px;font-weight:900;
+  box-shadow:0 6px 16px rgba(79,107,255,.35);
+}
+.nav-links{display:flex;align-items:center;gap:clamp(6px,1.4vw,22px);list-style:none;margin:0;padding:0}
+.nav-links a{padding:8px 10px;border-radius:10px;font-size:15px;color:var(--ink-2);transition:.2s}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand);background:#eef1ff}
+.burger{
+  display:none;width:44px;height:44px;border:1px solid var(--line);background:#fff;
+  border-radius:12px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--brand);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 500px at 82% 10%,#dfe6ff 0%,rgba(246,247,253,0) 62%),linear-gradient(180deg,#eef1ff,#f6f7fd 70%);
+  padding:clamp(36px,6vw,76px) 0 clamp(30px,5vw,60px);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(20px,4vw,52px);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--brand);
+  background:#fff;border:1px solid var(--line);padding:6px 14px;border-radius:999px;box-shadow:var(--shadow);
+}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:block}
+h1{font-size:clamp(26px,4.2vw,46px);line-height:1.28;margin:18px 0 14px;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--brand-2)}
+.hero p.lead{color:var(--ink-2);margin:0 0 24px;max-width:56ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:12px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;transition:.22s;font-size:15px;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;box-shadow:0 10px 24px rgba(79,107,255,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(79,107,255,.42)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand-2);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(14px,3vw,34px);list-style:none;padding:0;margin:0}
+.hero-stats li strong{display:block;font-size:clamp(19px,2.4vw,26px);color:var(--brand);line-height:1.2}
+.hero-stats li span{font-size:13px;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow-hover);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;right:-6px;bottom:-14px;background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:12px 16px;box-shadow:var(--shadow-hover);font-size:13px;color:var(--ink-2);max-width:220px;
+}
+.hero-badge b{display:block;color:var(--brand);font-size:15px}
+
+/* 通用 section */
+section{padding:clamp(40px,6vw,74px) 0}
+.sec-head{max-width:70ch;margin-bottom:clamp(20px,3vw,36px)}
+.sec-head h2{font-size:clamp(21px,3vw,32px);margin:0 0 10px;letter-spacing:-.3px}
+.sec-head p{color:var(--ink-2);margin:0}
+.tag-line{display:inline-block;font-size:12px;font-weight:800;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:8px}
+
+/* 剧集卡片 */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#cdd5ff}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e9edfb}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;left:12px;top:12px;background:rgba(20,26,46,.78);color:#fff;font-size:12px;
+  padding:4px 10px;border-radius:8px;backdrop-filter:blur(4px);
+}
+.card-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{font-size:17px;margin:0}
+.card-body p{margin:0;font-size:14px;color:var(--muted);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted);padding-top:6px;border-top:1px dashed var(--line)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;
+  font-size:13px;color:var(--ink-2);display:inline-flex;align-items:center;gap:6px;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.is-liked{background:#fff1ec;border-color:var(--accent);color:var(--accent);font-weight:700}
+
+/* 搜索筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:22px}
+.search-box{position:relative;flex:1;min-width:220px}
+.search-box input{
+  width:100%;padding:12px 16px 12px 42px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);transition:.2s;
+}
+.search-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(79,107,255,.12);outline:none}
+.search-box::before{content:"🔍";position:absolute;left:14px;top:50%;transform:translateY(-50%);font-size:14px;opacity:.6}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;font-size:14px;
+  cursor:pointer;color:var(--ink-2);transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.empty-hint{display:none;padding:26px;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 特色信息块 */
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.feature{
+  padding:24px;border-radius:var(--radius);background:linear-gradient(180deg,#f8f9ff,#ffffff);
+  border:1px solid var(--line);transition:.25s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:20px;margin-bottom:14px;
+  background:linear-gradient(135deg,#eef1ff,#dfe5ff);color:var(--brand);
+}
+.feature h3{font-size:17px;margin:0 0 8px}
+.feature p{margin:0;font-size:14.5px;color:var(--ink-2)}
+
+/* 双栏介绍 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,48px);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;width:100%}
+.split h2{font-size:clamp(20px,2.8vw,30px);margin:0 0 14px}
+.split p{color:var(--ink-2);margin:0 0 14px}
+.tick-list{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.tick-list li{display:flex;gap:10px;align-items:flex-start;font-size:14.8px;color:var(--ink-2)}
+.tick-list li::before{content:"✓";color:var(--ok);font-weight:900;flex:none}
+
+/* MV 列表 */
+.mv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.mv-item{
+  display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:12px;transition:.25s;
+}
+.mv-item:hover{border-color:#c7d0ff;box-shadow:var(--shadow);transform:translateX(4px)}
+.mv-item img{width:112px;height:74px;object-fit:cover;border-radius:10px;flex:none}
+.mv-item h3{font-size:15.5px;margin:0 0 4px}
+.mv-item p{margin:0;font-size:13px;color:var(--muted)}
+.mv-item .dur{font-size:12px;color:var(--brand-2);font-weight:700}
+
+/* FAQ */
+.faq-list{display:grid;gap:12px;max-width:900px}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 18px;transition:.2s}
+details[open]{border-color:#c7d0ff;box-shadow:var(--shadow)}
+summary{cursor:pointer;list-style:none;padding:16px 0;font-weight:700;font-size:15.5px;display:flex;justify-content:space-between;gap:12px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand-2);font-weight:900;transition:.2s}
+details[open] summary::after{content:"－"}
+details p{margin:0 0 16px;color:var(--ink-2);font-size:14.6px}
+
+/* 页脚 */
+.site-footer{background:#141a2e;color:#c8cfea;padding:clamp(34px,5vw,56px) 0 24px;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:28px}
+.site-footer h3{color:#fff;font-size:15px;margin:0 0 12px}
+.site-footer p{font-size:14px;color:#9aa4c9;margin:0 0 10px}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.site-footer a{font-size:14px;color:#aab3d6;transition:.2s}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:28px;padding-top:18px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:13px;color:#7e88ae}
+
+/* 浮动控件 */
+.float-tools{position:fixed;right:18px;bottom:20px;display:flex;flex-direction:column;gap:10px;z-index:70}
+.tool-btn{
+  width:46px;height:46px;border-radius:14px;border:1px solid var(--line);background:#fff;color:var(--brand);
+  display:grid;place-items:center;cursor:pointer;box-shadow:var(--shadow);font-size:17px;transition:.22s;
+}
+.tool-btn:hover{background:var(--brand);color:#fff;transform:translateY(-3px)}
+#backTop{opacity:0;visibility:hidden;transition:.25s}
+#backTop.show{opacity:1;visibility:visible}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:#141a2e;color:#fff;
+  padding:12px 22px;border-radius:12px;font-size:14px;box-shadow:var(--shadow-hover);opacity:0;
+  pointer-events:none;transition:.3s;z-index:90;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:68px;flex-direction:column;align-items:stretch;gap:2px;
+    background:#fff;border-bottom:1px solid var(--line);padding:10px 5%;box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;opacity:0;transition:.3s;pointer-events:none;
+  }
+  .nav-links.open{max-height:420px;opacity:1;pointer-events:auto;padding:10px 5% 16px}
+  .nav-links a{display:block;padding:12px 10px}
+  .hero-visual img{aspect-ratio:16/11}
+  .hero-badge{position:static;margin-top:14px;max-width:none}
+  .mv-item img{width:92px;height:64px}
+  h1{font-size:26px}
+}
+@media (max-width:520px){
+  .footer-grid{grid-template-columns:1fr}
+  .float-tools{right:12px;bottom:14px}
+  .hero-cta .btn{flex:1;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="9传媒剧在线mv在线看免费版首页">
+      <span class="logo-mark" aria-hidden="true">9</span>
+      9传媒剧在线mv在线看免费版
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#drama">热播剧集</a></li>
+        <li><a href="#mv">MV 精选</a></li>
+        <li><a href="#why">观看体验</a></li>
+        <li><a href="#guide">追剧指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i>全程免费 · 高清播放 · 多端同步</span>
+        <h1 id="heroTitle">9传媒剧在线mv在线看免费版：剧集与MV一站尽览</h1>
+        <p class="lead">
+          喜欢追长剧，也喜欢在深夜循环一首主题歌？9传媒剧在线mv在线看免费版把剧集正片、片头片尾曲、主演花絮与主题MV放在同一条时间线上。你可以在一个页面里从第一集看到大结局，也可以单独点开与剧情呼应的MV，重温那段配乐响起时的画面。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#drama">▶ 进入剧集专区</a>
+          <a class="btn btn-ghost" href="#mv">♪ 浏览 MV 歌单</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>1,240+</strong><span>在架剧集</span></li>
+          <li><strong>680+</strong><span>主题 MV</span></li>
+          <li><strong>4K/1080P</strong><span>自适应清晰度</span></li>
+          <li><strong>0 广告</strong><span>片头零打扰</span></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="9传媒剧集与主题MV在线观看界面示意图，影院银幕光影呈现剧集画面" width="1000" height="750" loading="eager">
+        <div class="hero-badge">
+          <b>今晚 20:00 更新</b>
+          悬疑剧《雾港回声》第 12 集，同步上线同名主题 MV。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 剧集专区 -->
+  <section id="drama" aria-labelledby="dramaTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">SERIES</span>
+        <h2 id="dramaTitle">9传媒剧在线：本周热播剧集片单</h2>
+        <p>剧集按连载状态与题材分类，支持关键词即时检索与标签筛选。每条片目都标注了更新进度、主创与关联MV，方便你判断先追哪一部。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px">搜索剧集或MV</label>
+          <input type="search" id="searchInput" placeholder="搜索剧名、主演或题材，例如：雾港、都市、悬疑" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="题材筛选">
+          <button class="chip is-active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="悬疑" type="button">悬疑</button>
+          <button class="chip" data-filter="都市" type="button">都市</button>
+          <button class="chip" data-filter="古装" type="button">古装</button>
+          <button class="chip" data-filter="青春" type="button">青春</button>
+        </div>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+
+        <article class="card" data-cat="悬疑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=700&q=70" alt="悬疑剧《雾港回声》海报氛围图，雨夜港口与霓虹灯牌" width="700" height="438" loading="lazy">
+            <span class="card-tag">悬疑 · 更新至12集</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港回声</h3>
+            <p>暴雨夜的老码头接连出现匿名录音，刑警与声音修复师联手追查二十年前的沉船谜案。节奏紧凑，每集结尾都有一个让人坐直的音效钩子。</p>
+            <div class="card-meta">
+              <span>主演：沈昀、孟知夏</span>
+              <button class="like-btn" type="button" data-like="1284">♥ <span>1284</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="都市">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=700&q=70" alt="都市剧《第八个路口》剧照风格图，高楼夜景与车流灯光" width="700" height="438" loading="lazy">
+            <span class="card-tag">都市 · 全24集</span>
+          </div>
+          <div class="card-body">
+            <h3>第八个路口</h3>
+            <p>三个原本毫无交集的年轻人，在同一座城市的八条主干道之间反复错过。轻悬疑外壳下藏着关于选择与原谅的温柔内核。</p>
+            <div class="card-meta">
+              <span>主演：林可、周砚青</span>
+              <button class="like-btn" type="button" data-like="962">♥ <span>962</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="古装">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=700&q=70" alt="古装剧《云上织月》氛围图，山间云海与古建筑飞檐" width="700" height="438" loading="lazy">
+            <span class="card-tag">古装 · 更新至8集</span>
+          </div>
+          <div class="card-body">
+            <h3>云上织月</h3>
+            <p>掌管云锦纹样的少女与失势皇子因一卷残图结伴同行。服化道考究，片头的水墨转场被不少观众单独截出来当壁纸。</p>
+            <div class="card-meta">
+              <span>主演：苏见月、裴敬之</span>
+              <button class="like-btn" type="button" data-like="1506">♥ <span>1506</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="青春">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="青春剧《操场上的八点半》剧照氛围图，傍晚操场与奔跑的学生" width="700" height="438" loading="lazy">
+            <span class="card-tag">青春 · 全16集</span>
+          </div>
+          <div class="card-body">
+            <h3>操场上的八点半</h3>
+            <p>一支快要解散的广播站，四个各有心事的高中生。没有狗血误会，只有夏天的风扇声、走音的吉他，和没来得及说出口的再见。</p>
+            <div class="card-meta">
+              <span>主演：陈以安、许诺</span>
+              <button class="like-btn" type="button" data-like="744">♥ <span>744</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="悬疑剧《无声证词》氛围图，清晨雾气笼罩的林地小径" width="700" height="438" loading="lazy">
+            <span class="card-tag">悬疑 · 更新至5集</span>
+          </div>
+          <div class="card-body">
+            <h3>无声证词</h3>
+            <p>法医新人接手一桩证据链完全成立的旧案，却发现所有证词都指向同一个被忽略的时间差。反转藏在细节里，值得二刷。</p>
+            <div class="card-meta">
+              <span>主演：顾言、白溪</span>
+              <button class="like-btn" type="button" data-like="611">♥ <span>611</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="都市">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="都市剧《半城烟火》氛围图，城市边缘的夕照与绿树" width="700" height="438" loading="lazy">
+            <span class="card-tag">都市 · 全20集</span>
+          </div>
+          <div class="card-body">
+            <h3>半城烟火</h3>
+            <p>开在老街深处的一家早餐铺，串起五户人家十年的悲欢。台词生活化，配乐克制，适合周末一次看完。</p>
+            <div class="card-meta">
+              <span>主演：郝文、许南</span>
+              <button class="like-btn" type="button" data-like="883">♥ <span>883</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的剧集，换个关键词试试，比如“悬疑”“都市”或主演名字。</p>
+    </div>
+  </section>
+
+  <!-- 观看体验 -->
+  <section id="why" class="alt-bg" aria-labelledby="whyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">EXPERIENCE</span>
+        <h2 id="whyTitle">为什么观众选择 9传媒MV在线看</h2>
+        <p>观看体验决定了你会不会看完一集还想接着点下一集。我们把影响观感的关键环节逐一做了打磨，从清晰度到字幕，从切合集到切换MV。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>秒开不卡顿</h3>
+          <p>基于分片预加载与带宽自适应，弱网环境下自动降到标清保连续，网络恢复后无感切回高清，避免反复缓冲打断剧情。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🎧</div>
+          <h3>MV 与剧集联动</h3>
+          <p>每部剧的片头曲、插曲与主题MV都挂载在同一剧集页面，看到动情处可以直接跳到对应歌曲，无需再翻找歌单。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>手机平板无缝续播</h3>
+          <p>观看进度云端记录，从手机切到平板会自动定位到上次暂停的那一秒，通勤路上看到哪，回家接着看。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🈶</div>
+          <h3>简体字幕与台词本</h3>
+          <p>提供可切换的简体中文字幕，重点剧集附带精选台词本，方便方言与专业术语难以听清时对照理解。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🔒</div>
+          <h3>清爽无干扰</h3>
+          <p>全站免费观看，播放前不插入贴片广告，页面仅保留必要导航，减少误触跳转带来的观感中断。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🔍</div>
+          <h3>精准检索</h3>
+          <p>支持剧名、主演、题材三重匹配，输入模糊关键词也能给出候选列表，找剧不再靠一层层翻目录。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MV 歌单 -->
+  <section id="mv" aria-labelledby="mvTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">MUSIC VIDEO</span>
+        <h2 id="mvTitle">9传媒MV在线看：本月高口碑音乐影像</h2>
+        <p>MV 不只是宣传物料，很多短片本身就是独立成篇的影像作品。以下歌单按情绪分组，点开即可观看，也支持复制链接分享给同好。</p>
+      </div>
+
+      <div class="mv-grid">
+        <div class="mv-item">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=400&q=70" alt="音乐影像《雾港回声》主题曲MV画面，舞台逆光与人物剪影" width="400" height="264" loading="lazy">
+          <div>
+            <h3>雾港回声 · 同名主题曲</h3>
+            <p>沈昀演唱，低音弦乐铺底，副歌在雨声里陡然打开。</p>
+            <span class="dur">3分42秒</span>
+          </div>
+        </div>
+        <div class="mv-item">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=400&q=70" alt="音乐影像《第八个路口》插曲MV画面，吉他演奏近景" width="400" height="264" loading="lazy">
+          <div>
+            <h3>第八个路口 · 插曲《晚一点》</h3>
+            <p>一把木吉他贯穿全片，画面在四个路口之间来回切换。</p>
+            <span class="dur">4分05秒</span>
+          </div>
+        </div>
+        <div class="mv-item">
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=400&q=70" alt="音乐影像《云上织月》片头MV画面，录音棚演唱" width="400" height="264" loading="lazy">
+          <div>
+            <h3>云上织月 · 片头《织云谣》</h3>
+            <p>古筝与电子音色混搭，水墨镜头一镜到底。</p>
+            <span class="dur">2分58秒</span>
+          </div>
+        </div>
+        <div class="mv-item">
+          <img src="https://images.unsplash.com/photo-1487215078519-e21cc028cb29?auto=format&fit=crop&w=400&q=70" alt="音乐影像《操场上的八点半》片尾MV画面，现场乐队演出" width="400" height="264" loading="lazy">
+          <div>
+            <h3>操场上的八点半 · 片尾曲</h3>
+            <p>四个演员亲自演唱，录音室花絮被剪进了正片。</p>
+            <span class="dur">3分20秒</span>
+          </div>
+        </div>
+        <div class="mv-item">
+          <img src="https://images.unsplash.com/photo-1499028344343-cd173ffc68a9?auto=format&fit=crop&w=400&q=70" alt="音乐影像《无声证词》片尾MV画面，钢琴独奏特写" width="400" height="264" loading="lazy">
+          <div>
+            <h3>无声证词 · 片尾《回声之外》</h3>
+            <p>钢琴独奏版与交响版双版本，剧迷更偏爱前者。</p>
+            <span class="dur">5分12秒</span>
+          </div>
+        </div>
+        <div class="mv-item">
+          <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=400&q=70" alt="音乐影像《半城烟火》概念MV画面，清晨街道与热气蒸腾的餐铺" width="400" height="264" loading="lazy">
+          <div>
+            <h3>半城烟火 · 概念MV</h3>
+            <p>没有一句歌词，全部由环境声与人声哼唱构成。</p>
+            <span class="dur">4分30秒</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观看体验介绍双栏 -->
+  <section class="alt-bg" aria-labelledby="aboutTitle">
+    <div class="wrap split">
+      <div>
+        <span class="tag-line">ABOUT</span>
+        <h2 id="aboutTitle">把剧集和MV放在同一个片场</h2>
+        <p>不少观众有这样的体验：某部剧追完了，主题曲却一直留在歌单里；某支MV循环了很久，才发现它其实讲的是同一段故事。9传媒剧在线mv在线看免费版想做的，就是把这两条线索接起来。</p>
+        <p>我们按剧集整理音乐素材，按歌单反向关联剧集，让你在感动的那一秒，能立刻找到与之对应的影像和曲子。所有资源免费开放，播放页结构简洁，重点始终放在内容本身。</p>
+        <ul class="tick-list">
+          <li>每部剧集自动挂载官方 MV、插曲与花絮，切换不跳页</li>
+          <li>片单按题材与更新状态分类，支持关键词即时过滤</li>
+          <li>观看记录与收藏同步，换设备也能接着看</li>
+          <li>字幕与清晰度可自由组合，弱网也能流畅播放</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=900&q=70" alt="9传媒剧集与MV观看场景示意，大屏与手机同步播放" width="900" height="620" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- 追剧指南 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">GUIDE</span>
+        <h2 id="guideTitle">新手指南：三步找到想看的剧与MV</h2>
+        <p>第一次来访不必担心迷路，按下面的路径通常三十秒内就能进入想看的片子。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">1</div>
+          <h3>第一步：按题材筛选</h3>
+          <p>在剧集专区页面上方的标签栏中点选“悬疑”“都市”“古装”或“青春”，列表会立刻收窄。想找具体某部剧，直接在搜索框输入剧名或主演姓名即可。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">2</div>
+          <h3>第二步：看进度再点开</h3>
+          <p>每张卡片的左上角标注题材与更新状态，“全24集”代表可以一次看完，“更新至12集”则适合边追边讨论。点开剧集后默认从第一集开始，已看过的会自动续播。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">3</div>
+          <h3>第三步：顺手收藏 MV</h3>
+          <p>在剧集页面底部可以看到关联的MV列表，听到喜欢的主题曲时点一下收藏，之后在MV歌单里就能直接回看，不必再翻一层层分集。</p>
+        </div>
+      </div>
+      <p style="margin-top:22px;color:var(--ink-2)">
+        如果你更习惯按情绪挑片：想在深夜被悬疑剧情抓住，优先看《雾港回声》与《无声证词》；想放松心情，可以选《半城烟火》或《操场上的八点半》；被《云上织月》的水墨画面打动后，别忘了去MV专区把《织云谣》再看一遍。追剧这件事，本来就该是随心而定的。
+      </p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">FAQ</span>
+        <h2 id="faqTitle">关于 9传媒剧在线mv在线看免费版的常见问题</h2>
+        <p>以下问题来自观众反馈，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>真的完全免费吗？需要注册账号吗？</summary>
+          <p>剧集与MV的观看均为免费，不需要付费订阅。浏览和播放无需登录；只有收藏歌单、同步多端观看进度等附加功能，才建议创建一个免费账号来保存个人记录。</p>
+        </details>
+        <details>
+          <summary>手机上观看会消耗很多流量吗？</summary>
+          <p>页面默认根据当前网络自动选择清晰度，移动网络下会优先使用标清以节省流量，连上无线网络后自动切回高清。你也能在播放器右下角手动锁定清晰度。</p>
+        </details>
+        <details>
+          <summary>MV 和剧集是分开找的吗？</summary>
+          <p>不分开。每部剧集的详情页都会挂载对应的片头曲、插曲与主题MV，点击即可观看。同时也保留了独立的MV歌单，方便按情绪或曲风浏览，两种入口互相打通。</p>
+        </details>
+        <details>
+          <summary>搜索不到想看的剧怎么办？</summary>
+          <p>可以尝试只输入剧名中的两个字、主演姓名或题材名称，系统会给出候选结果。若确实暂未上架，欢迎通过页面下方的反馈入口告知，我们会按观看热度安排优先收录。</p>
+        </details>
+        <details>
+          <summary>观看记录会保留多久？</summary>
+          <p>浏览器本地的观看记录默认长期保留，清除浏览器数据后会重置；登录账号后，记录会保存在云端并同步到其他设备，换手机也不会丢掉进度。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>9传媒剧在线mv在线看免费版</h3>
+        <p>剧集与音乐影像一体化的在线观看站点，用清晰的分类和干净的播放页，让追剧和听歌回到内容本身。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#drama">热播剧集</a></li>
+          <li><a href="#mv">MV 精选</a></li>
+          <li><a href="#guide">追剧指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门题材</h3>
+        <ul>
+          <li><a href="#drama">悬疑剧集</a></li>
+          <li><a href="#drama">都市情感</a></li>
+          <li><a href="#drama">古装仙侠</a></li>
+          <li><a href="#drama">青春校园</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容声明</h3>
+        <p>本站页面信息为剧集与MV的观看引导与整理，播放页以实际呈现为准。页面中出现的剧名、歌单与主创信息用于内容索引。</p>
+        <p>更新时间：2026 年 12 月 3 日</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 9传媒剧在线mv在线看免费版</span>
+      <span>专注剧集与主题MV的免费在线观看体验</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button class="tool-btn" id="shareBtn" type="button" title="复制本页链接" aria-label="复制本页链接">🔗</button>
+  <button class="tool-btn" id="backTop" type="button" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"9传媒剧在线mv在线看免费版",
+  "alternateName":"9传媒剧在线MV免费观看",
+  "url":"https://www.example.com/",
+  "description":"9传媒剧在线mv在线看免费版，提供剧集正片与主题MV高清免费观看服务，包含片单筛选、MV歌单与追剧指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"9传媒剧在线mv在线看免费版",
+    "url":"https://www.example.com/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var input = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = card.textContent.toLowerCase();
+      var matchCat = (activeFilter === 'all') || (cat === activeFilter);
+      var matchKw = (!kw) || text.indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyHint.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  input.addEventListener('input', applyFilters);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-like'), 10) || 0;
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('is-liked');
+      span.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，感谢你的喜欢' : '已取消点赞');
+    });
+  });
+
+  /* Toast */
+  var toastTimer = null;
+  var toastEl = document.getElementById('toast');
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享给剧友');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制，快去分享给剧友'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
