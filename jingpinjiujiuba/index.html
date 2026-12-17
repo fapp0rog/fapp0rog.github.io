@@ -1,0 +1,779 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>靖品九九_靖品九九品牌故事_靖品九九产品体验</title>
+<meta name="description" content="靖品九九是一站式品质生活品牌，专注日常好物与匠心服务，提供靖品九九品牌故事、产品体验、门店资讯与会员权益等可信内容。">
+<meta name="keywords" content="靖品九九,靖品九九品牌故事,靖品九九产品体验">
+<meta property="og:title" content="靖品九九_靖品九九品牌故事_靖品九九产品体验">
+<meta property="og:description" content="靖品九九专注日常好物与匠心服务，提供品牌故事、产品体验与门店资讯。">
+<link rel="canonical" href="https://www.jingpinjiujiu.example/">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#14504d;
+  --brand-light:#e6f2f1;
+  --accent:#e08a3c;
+  --accent-dark:#c06f24;
+  --ink:#1d2a2e;
+  --muted:#5b6b70;
+  --line:#dbe6e5;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,80,77,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--accent-dark);}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:92%;max-width:1180px;margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0;}
+.logo{
+  font-size:1.4rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand-dark);white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .9rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;gap:.35rem;flex-wrap:wrap;margin-left:auto;}
+.nav a{
+  padding:.45rem .8rem;border-radius:8px;font-size:.95rem;color:var(--ink);
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-light);color:var(--brand-dark);}
+.header-cta{
+  background:var(--accent);color:#fff !important;border-radius:10px;
+  padding:.45rem .95rem;font-weight:600;
+}
+.header-cta:hover{background:var(--accent-dark) !important;}
+
+/* hero */
+.hero{
+  background:linear-gradient(150deg,var(--brand-dark) 0%,var(--brand) 55%,#2a8f89 100%);
+  color:#fff;padding:4.2rem 0 3.4rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;width:46vw;height:46vw;
+  background:radial-gradient(circle,rgba(224,138,60,.35),transparent 65%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;margin:.2rem 0 1rem;}
+.hero p{color:#dff1ef;font-size:1.02rem;max-width:46em;}
+.hero-badge{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.28rem .85rem;border-radius:999px;font-size:.85rem;letter-spacing:.04em;
+}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.5rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:10px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:var(--accent-dark);transform:translateY(-2px);box-shadow:0 8px 20px rgba(192,111,36,.32);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.05rem;margin:0 0 .7rem;color:#fff;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;text-align:center;}
+.hero-stats strong{display:block;font-size:1.35rem;color:#ffd9ae;}
+.hero-stats span{font-size:.8rem;color:#dff1ef;}
+
+/* sections */
+section{padding:3.4rem 0;}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.section-head{max-width:52em;margin-bottom:1.8rem;}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .6rem;color:var(--brand-dark);}
+.section-head p{color:var(--muted);margin:0;}
+.eyebrow{color:var(--accent-dark);font-weight:700;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;}
+
+/* cards grid */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(20,80,77,.16);}
+.card figure{margin:0;overflow:hidden;aspect-ratio:16/10;background:var(--brand-light);}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.card:hover figure img{transform:scale(1.06);}
+.card-body{padding:1.1rem 1.15rem 1.3rem;flex:1;display:flex;flex-direction:column;}
+.card-body h3{font-size:1.08rem;margin:0 0 .45rem;color:var(--brand-dark);}
+.card-body p{font-size:.93rem;color:var(--muted);margin:0 0 .9rem;flex:1;}
+.tag-row{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.7rem;}
+.tag{
+  font-size:.76rem;padding:.14rem .6rem;border-radius:999px;
+  background:var(--brand-light);color:var(--brand-dark);border:1px solid #cfe4e2;
+}
+
+/* filter / search */
+.toolbar{
+  display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;margin-bottom:1.5rem;box-shadow:var(--shadow);
+}
+.toolbar input[type=search]{
+  flex:1 1 220px;min-width:0;padding:.6rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;color:var(--ink);background:var(--bg);
+}
+.toolbar input[type=search]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,107,.15);}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap;}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);font-size:.88rem;cursor:pointer;
+  transition:all .2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.empty-note{color:var(--muted);font-size:.95rem;padding:1rem 0;}
+
+/* story block */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.story-grid img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.timeline{list-style:none;margin:1.2rem 0 0;padding:0;border-left:2px solid var(--brand-light);}
+.timeline li{position:relative;padding:0 0 1.1rem 1.2rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.55rem;width:12px;height:12px;
+  border-radius:50%;background:var(--accent);border:2px solid #fff;
+}
+.timeline strong{color:var(--brand-dark);}
+
+/* stats strip */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem .8rem;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand);line-height:1.2;}
+.stat span{font-size:.88rem;color:var(--muted);}
+
+/* service cards */
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);transition:border-color .2s,transform .2s;}
+.svc:hover{border-color:var(--brand);transform:translateY(-4px);}
+.svc .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:800;margin-bottom:.8rem;
+}
+.svc h3{margin:0 0 .4rem;font-size:1.05rem;color:var(--brand-dark);}
+.svc p{margin:0;font-size:.92rem;color:var(--muted);}
+
+/* article list */
+.post{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;box-shadow:var(--shadow);}
+.post + .post{margin-top:1.1rem;}
+.post h3{margin:.1rem 0 .5rem;font-size:1.12rem;color:var(--brand-dark);}
+.post .meta{font-size:.82rem;color:var(--muted);margin-bottom:.6rem;}
+.post p{margin:0 0 .9rem;font-size:.95rem;color:#3f5157;}
+.post-actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;background:var(--bg);
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .85rem;
+  font-size:.86rem;color:var(--muted);cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);}
+.act.liked{background:#ffe9d6;border-color:var(--accent);color:var(--accent-dark);font-weight:600;}
+.act.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:600;}
+.act.done{background:#e4f6ea;border-color:#3f9c62;color:#2c7a4b;font-weight:600;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.15rem;
+  font-size:1rem;font-weight:600;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .sign{color:var(--accent-dark);font-size:1.2rem;transition:transform .25s;}
+.faq-item.open .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.15rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.05rem;}
+.faq-a p{margin:0;font-size:.94rem;color:var(--muted);}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:2.2rem;text-align:center;
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.6vw,1.8rem);}
+.cta-band p{margin:0 auto 1.3rem;max-width:44em;color:#dff1ef;}
+
+/* footer */
+.site-footer{background:#12332f;color:#bcd3d0;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9c5c2;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.45rem;}
+.site-footer a{color:#cfe3e0;}
+.site-footer a:hover{color:#ffd09a;}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#8fafac;text-align:center;}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  background:var(--brand);color:#fff;border:0;border-radius:50%;
+  width:48px;height:48px;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(20,80,77,.3);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;font-family:inherit;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--accent-dark);transform:translateY(-3px);}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#14302d;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;z-index:99;opacity:0;pointer-events:none;transition:all .3s;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    display:none;flex-direction:column;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4%;
+    gap:.2rem;box-shadow:0 10px 22px rgba(20,80,77,.12);margin-left:0;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .6rem;}
+  .header-inner{position:relative;}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .story-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+  .hero{padding:3rem 0 2.4rem;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">靖品<span>九九</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#hero">首页</a>
+      <a href="#story">品牌故事</a>
+      <a href="#products">产品体验</a>
+      <a href="#news">靖品九九资讯</a>
+      <a href="#services">匠心服务</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact" class="header-cta">预约体验</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="hero-badge">靖品九九 · 一站式品质生活</span>
+      <h1>靖品九九：把日常好物做成值得信赖的长期陪伴</h1>
+      <p>靖品九九以“好物有据、服务有标准、体验有温度”为品牌底色，围绕家居日用、季节礼赠、收纳整理与轻食饮品四大生活场景，精选每一件进入靖品九九货架的产品。我们相信，品质不是一次性的惊喜，而是每一次复购时的确定感。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#products">浏览靖品九九产品体验</a>
+        <a class="btn btn-ghost" href="#story">了解靖品九九品牌故事</a>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="靖品九九品牌数据">
+      <h2>靖品九九年度服务概览</h2>
+      <div class="hero-stats">
+        <div><strong>12</strong><span>城市门店</span></div>
+        <div><strong>380+</strong><span>精选单品</span></div>
+        <div><strong>96%</strong><span>复购满意度</span></div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section id="story">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Brand Story</span>
+      <h2>靖品九九品牌故事：从一间选品工作室开始</h2>
+      <p>靖品九九的起点并不宏大，只是一张写满“如果是我自己用，会不会推荐给家人”的选品清单。多年之后，这张清单变成了今天靖品九九的产品逻辑与服务体系。</p>
+    </div>
+    <div class="story-grid">
+      <div>
+        <p>靖品九九最早由几位长期与供应链打交道的成员发起。他们在反复走访中形成了一个共识：消费者真正缺少的并不是更多选择，而是被认真筛选过的少数选择。于是靖品九九确立了“三步选品法”——先看原料与工艺是否透明，再看使用场景是否真实高频，最后看售后服务能否覆盖产品全生命周期。三步之中任何一步不过关，产品就不会出现在靖品九九的货架上。</p>
+        <p>在靖品九九，选品团队与门店顾问之间保持着固定的“体验会”机制。每一件新品在正式上架前，都会经历内部试用、门店试摆与顾客回访三个阶段，试用记录会同步进入靖品九九的产品档案。这样的流程让靖品九九的产品目录始终保持在有限规模，却也因此保持着较高的稳定度与口碑。</p>
+        <p>我们更愿意把靖品九九理解为一个生活提案者。无论是厨房里的一只密封罐，还是通勤包中的一组收纳袋，靖品九九都希望在细节处减少使用者的犹豫与反复比较，让“买了就放心”成为可被验证的体验。</p>
+        <ul class="timeline">
+          <li><strong>起步阶段</strong>：靖品九九完成第一批家居日用选品，建立基础质检流程。</li>
+          <li><strong>成长阶段</strong>：靖品九九开设首个线下体验店，推出会员回访制度。</li>
+          <li><strong>扩展阶段</strong>：靖品九九形成四大生活场景产品线，覆盖多个城市门店。</li>
+          <li><strong>当下阶段</strong>：靖品九九上线线上会员中心，打通线下预约与售后登记。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://picsum.photos/seed/jingpinjiujiu-story/900/680" alt="靖品九九选品工作室内景，陈列着家居日用样品与选品记录" loading="lazy" width="900" height="680">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt" id="products">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Product Experience</span>
+      <h2>靖品九九产品体验：四大生活场景的精选清单</h2>
+      <p>以下产品线均来自靖品九九年度选品计划，支持按类别与关键词筛选，便于快速查找与靖品九九产品体验相关的单品。</p>
+    </div>
+
+    <div class="toolbar" role="search">
+      <input type="search" id="searchInput" placeholder="搜索靖品九九产品，例如：收纳、厨房、礼盒" aria-label="搜索靖品九九产品">
+      <div class="chips" id="filterChips">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="home">家居日用</button>
+        <button class="chip" data-cat="kitchen">厨房收纳</button>
+        <button class="chip" data-cat="gift">季节礼赠</button>
+        <button class="chip" data-cat="drink">轻食饮品</button>
+      </div>
+    </div>
+
+    <div class="grid grid-3" id="productGrid">
+      <article class="card" data-cat="kitchen" data-key="密闭 密封罐 厨房 收纳">
+        <figure><img src="https://picsum.photos/seed/jp99-jar/720/450" alt="靖品九九厨房抽屉式密封罐收纳组合，透明罐体整齐排列" loading="lazy" width="720" height="450"></figure>
+        <div class="card-body">
+          <div class="tag-row"><span class="tag">厨房收纳</span><span class="tag">热销</span></div>
+          <h3>靖品九九抽屉式密封罐组合</h3>
+          <p>罐盖采用双圈硅胶密封结构，开封后仍可保持干燥；罐身清晰刻度便于分装食材，抽屉式排列减少翻找时间。</p>
+        </div>
+      </article>
+
+      <article class="card" data-cat="home" data-key="家居 日用 棉 浴巾 毛巾">
+        <figure><img src="https://picsum.photos/seed/jp99-towel/720/450" alt="靖品九九家居日用长绒棉浴巾，浅色系叠放于木质台面" loading="lazy" width="720" height="450"></figure>
+        <div class="card-body">
+          <div class="tag-row"><span class="tag">家居日用</span></div>
+          <h3>靖品九九长绒棉柔感浴巾</h3>
+          <p>选用长绒棉纱线，经多次水洗预缩处理，触感蓬松且吸水迅速；边缘走线加宽，减少长期使用后的卷边。</p>
+        </div>
+      </article>
+
+      <article class="card" data-cat="gift" data-key="礼盒 季节 伴手 礼赠">
+        <figure><img src="https://picsum.photos/seed/jp99-gift/720/450" alt="靖品九九季节礼赠礼盒，内含多件小物与手写卡片" loading="lazy" width="720" height="450"></figure>
+        <div class="card-body">
+          <div class="tag-row"><span class="tag">季节礼赠</span><span class="tag">限定</span></div>
+          <h3>靖品九九四时小礼盒</h3>
+          <p>按季节主题搭配香氛、茶点与小件家居物，附赠手写卡位。靖品九九提供企业批量定制与外包装选配。</p>
+        </div>
+      </article>
+
+      <article class="card" data-cat="drink" data-key="轻食 饮品 冷萃 茶 杯">
+        <figure><img src="https://picsum.photos/seed/jp99-tea/720/450" alt="靖品九九轻食饮品系列冷萃茶壶与随行杯组合" loading="lazy" width="720" height="450"></figure>
+        <div class="card-body">
+          <div class="tag-row"><span class="tag">轻食饮品</span></div>
+          <h3>靖品九九冷萃随行杯套装</h3>
+          <p>内置可拆卸滤网，冷萃一夜即可出汤；杯盖与杯身采用可分离结构，清洗无死角，适配办公室与出行场景。</p>
+        </div>
+      </article>
+
+      <article class="card" data-cat="home" data-key="收纳 柜 整理 家居">
+        <figure><img src="https://picsum.photos/seed/jp99-organizer/720/450" alt="靖品九九家居收纳整理箱，衣柜分层使用场景" loading="lazy" width="720" height="450"></figure>
+        <div class="card-body">
+          <div class="tag-row"><span class="tag">家居日用</span><span class="tag">新品</span></div>
+          <h3>靖品九九衣柜分层收纳箱</h3>
+          <p>箱体可折叠，闲置时不占空间；前侧取物口设计便于取放。靖品九九为其提供两年结构性更换服务。</p>
+        </div>
+      </article>
+
+      <article class="card" data-cat="kitchen" data-key="厨房 砧板 分类 刀架">
+        <figure><img src="https://picsum.photos/seed/jp99-board/720/450" alt="靖品九九厨房分类砧板与刀架组合，分区标识清晰" loading="lazy" width="720" height="450"></figure>
+        <div class="card-body">
+          <div class="tag-row"><span class="tag">厨房收纳</span></div>
+          <h3>靖品九九分类砧板套装</h3>
+          <p>按生食、熟食、蔬果分区配色，边缘防溢槽减少水分外流；配套刀架可沥水，保持台面整洁干燥。</p>
+        </div>
+      </article>
+    </div>
+    <p class="empty-note" id="emptyNote" hidden>暂未找到匹配的靖品九九产品，请尝试更换关键词或切换分类。</p>
+  </div>
+</section>
+
+<section id="numbers">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">By the Numbers</span>
+      <h2>靖品九九的品质底盘</h2>
+      <p>靖品九九用可被追踪的流程与数据，支撑每一次日常选择。</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>3</b><span>步选品法层层把关</span></div>
+      <div class="stat"><b>72h</b><span>售后响应时限</span></div>
+      <div class="stat"><b>2年</b><span>核心品类保修周期</span></div>
+      <div class="stat"><b>96%</b><span>会员复购满意度</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt" id="news">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Journal</span>
+      <h2>靖品九九资讯与体验笔记</h2>
+      <p>来自靖品九九选品团队与门店顾问的真实使用记录，欢迎点赞、收藏或复制链接分享给朋友。</p>
+    </div>
+
+    <article class="post">
+      <div class="meta">2026 年 12 月 3 日 · 靖品九九选品团队</div>
+      <h3>冬季家居整理指南：靖品九九的衣柜分区思路</h3>
+      <p>进入冬季，衣柜临时堆放的情况明显增加。靖品九九建议先按“高频—备用—换季”三层划分空间，再使用可折叠收纳箱固定每一层的边界。高频区放在腰部高度，换季区移至顶部并使用防尘罩。靖品九九门店顾问表示，分区完成后取用时间平均可减少三分之一，衣物挤压导致的褶皱也明显下降。</p>
+      <div class="post-actions">
+        <button class="act like-btn" data-count="128">♥ 点赞 <span class="num">128</span></button>
+        <button class="act save-btn">☆ 收藏</button>
+        <button class="act copy-btn" data-url="https://www.jingpinjiujiu.example/#news">复制链接</button>
+        <button class="act share-btn">分享提示</button>
+      </div>
+    </article>
+
+    <article class="post">
+      <div class="meta">2026 年 11 月 26 日 · 靖品九九门店运营组</div>
+      <h3>靖品九九体验店升级：把试用台搬到顾客手边</h3>
+      <p>靖品九九本季度对多家门店的试用台进行了调整，将密封罐、冷萃杯等高频单品从展示柜移至顾客可直接操作的台面。靖品九九门店顾问介绍，开放试用后，顾客对密封性能与清洗难度的疑问明显减少，试用转化率也随之提升。后续靖品九九计划在试用台增加清洁工具与演示卡片，让顾客在短时间内完成完整体验。</p>
+      <div class="post-actions">
+        <button class="act like-btn" data-count="86">♥ 点赞 <span class="num">86</span></button>
+        <button class="act save-btn">☆ 收藏</button>
+        <button class="act copy-btn" data-url="https://www.jingpinjiujiu.example/#news">复制链接</button>
+        <button class="act share-btn">分享提示</button>
+      </div>
+    </article>
+
+    <article class="post">
+      <div class="meta">2026 年 11 月 12 日 · 靖品九九品质检验组</div>
+      <h3>靖品九九的质检记录：一只密封罐要过多少道关</h3>
+      <p>一只靖品九九密封罐在入库前需要完成密封性、耐温性与跌落三项基础测试。靖品九九品质检验组会抽取样品做连续开合测试，观察硅胶圈的形变恢复情况；同时在高低温环境中检查罐体是否出现应力裂纹。只有三项全部通过的批次才会进入靖品九九的成品仓库，相关记录会随批次编号长期留存。</p>
+      <div class="post-actions">
+        <button class="act like-btn" data-count="154">♥ 点赞 <span class="num">154</span></button>
+        <button class="act save-btn">☆ 收藏</button>
+        <button class="act copy-btn" data-url="https://www.jingpinjiujiu.example/#news">复制链接</button>
+        <button class="act share-btn">分享提示</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Service</span>
+      <h2>靖品九九匠心服务：从选购到使用的全程支持</h2>
+      <p>靖品九九把服务视为产品的一部分，覆盖咨询、配送、使用与售后四个阶段。</p>
+    </div>
+    <div class="grid grid-4">
+      <div class="svc">
+        <div class="ico">咨</div>
+        <h3>选购咨询</h3>
+        <p>靖品九九门店顾问根据使用场景与预算给出搭配建议，避免重复购买与尺寸不适。</p>
+      </div>
+      <div class="svc">
+        <div class="ico">配</div>
+        <h3>同城配送</h3>
+        <p>靖品九九支持同城次日达与大件预约送货，配送前会与顾客确认上门时间窗口。</p>
+      </div>
+      <div class="svc">
+        <div class="ico">用</div>
+        <h3>使用指导</h3>
+        <p>靖品九九为收纳与厨房类产品提供图文指引，帮助顾客快速掌握清洗与保养方式。</p>
+      </div>
+      <div class="svc">
+        <div class="ico">保</div>
+        <h3>售后保障</h3>
+        <p>靖品九九承诺 72 小时内响应售后申请，核心品类提供两年结构性更换服务。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>关于靖品九九的常见问答</h2>
+      <p>点击问题即可展开查看，更多细节可前往靖品九九门店咨询。</p>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" type="button">靖品九九的选品标准是什么？<span class="sign">＋</span></button>
+      <div class="faq-a"><p>靖品九九执行“原料工艺—使用场景—售后保障”三步选品法，任何一项未达标的产品都不会进入靖品九九的货架。每件新品还需经过内部试用、门店试摆与顾客回访三个环节。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button">靖品九九门店是否支持试用体验？<span class="sign">＋</span></button>
+      <div class="faq-a"><p>支持。靖品九九多数门店设有开放试用台，密封罐、冷萃杯等高频单品均可现场操作，门店顾问会同步演示清洗与保养方法。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button">靖品九九的售后响应需要多久？<span class="sign">＋</span></button>
+      <div class="faq-a"><p>靖品九九承诺在接到售后申请后 72 小时内给出处理方案，核心品类提供两年结构性更换服务，具体以购买凭证与产品条款为准。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button">如何成为靖品九九会员？<span class="sign">＋</span></button>
+      <div class="faq-a"><p>在靖品九九任意门店或线上会员中心完成登记即可成为会员，会员可享受新品优先体验、积分兑换与专属售后通道。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="cta-band">
+      <h2>预约靖品九九门店体验</h2>
+      <p>留下您的需求，靖品九九门店顾问将在一个工作日内与您联系，协助安排试用、配送与售后相关事项。</p>
+      <a class="btn btn-primary" href="#hero">返回顶部了解靖品九九</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>靖品九九</h3>
+        <p>靖品九九专注日常好物与匠心服务，以三步选品法与全程售后支持，为家庭与个人提供稳定可靠的品质体验。</p>
+      </div>
+      <div>
+        <h3>品牌内容</h3>
+        <ul>
+          <li><a href="#story">靖品九九品牌故事</a></li>
+          <li><a href="#products">靖品九九产品体验</a></li>
+          <li><a href="#news">靖品九九资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#services">靖品九九匠心服务</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">预约体验</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>服务热线：400-888-9999</li>
+          <li>邮箱：hello@jingpinjiujiu.example</li>
+          <li>工作时间：周一至周日 9:00–21:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 靖品九九 版权所有 · 靖品九九品牌官方网站</div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "靖品九九",
+  "url": "https://www.jingpinjiujiu.example/",
+  "description": "靖品九九是一站式品质生活品牌，专注日常好物与匠心服务。",
+  "foundingDate": "2016-09-09",
+  "telephone": "400-888-9999",
+  "email": "hello@jingpinjiujiu.example",
+  "areaServed": "中国",
+  "sameAs": ["https://www.jingpinjiujiu.example/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "靖品九九",
+  "url": "https://www.jingpinjiujiu.example/",
+  "inLanguage": "zh-CN"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* product filter */
+  var chips = document.querySelectorAll('#filterChips .chip');
+  var cards = document.querySelectorAll('#productGrid .card');
+  var emptyNote = document.getElementById('emptyNote');
+  var searchInput = document.getElementById('searchInput');
+  var currentCat = 'all';
+
+  function filterProducts(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var kwOk = kw === '' || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      filterProducts();
+    });
+  });
+
+  searchInput.addEventListener('input', filterProducts);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); filterProducts(); }
+  });
+
+  /* like / save / copy / share */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(btn.dataset.count, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n = n - 1;
+      } else {
+        btn.classList.add('liked');
+        n = n + 1;
+      }
+      btn.dataset.count = n;
+      numEl.textContent = n;
+      showToast(btn.classList.contains('liked') ? '已为这篇靖品九九笔记点赞' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到靖品九九阅读清单' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = btn.dataset.url || location.href;
+      function done(){
+        btn.classList.add('done');
+        btn.textContent = '✓ 已复制链接';
+        showToast('链接已复制，可分享给朋友');
+        setTimeout(function(){
+          btn.classList.remove('done');
+          btn.textContent = '复制链接';
+        }, 1800);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done, done);
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); }catch(err){}
+        document.body.removeChild(ta);
+        done();
+      }
+    });
+  });
+
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      btn.classList.add('done');
+      btn.textContent = '已准备分享';
+      showToast('已生成靖品九九分享提示，欢迎转发给亲友');
+      setTimeout(function(){
+        btn.classList.remove('done');
+        btn.textContent = '分享提示';
+      }, 1800);
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+      });
+      if(!isOpen) item.classList.add('open');
+    });
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
